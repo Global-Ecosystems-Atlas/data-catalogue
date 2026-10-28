@@ -75,8 +75,6 @@ authors:
 doi: 10.5281/zenodo.21831687
 repository-code: https://github.com/Global-Ecosystems-Atlas/data-catalogue
 # - Should be in the future: https://github.com/Global-Ecosystems-Atlas/data-catalogue-dev
-# - Double check that this script should be there: https://github.com/Global-Ecosystems-Atlas/data-catalogue/tree/main/code
-#   All code should be in 'data-catalogue-dev', and only data should be in 'data-catalogue'
 # - Rename 'data-catalogue-dev' to something more appropriate, like 'data-catalogue-code' or 'data-catalogue-scripts'
 url: https://www.globalecosystemsatlas.org
 abstract: >-
